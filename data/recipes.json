@@ -1,0 +1,16 @@
+{
+  "_comment": "How to make things. 'station' means you must stand near that block (like a workbench) to craft it. No station = craft anywhere.",
+  "recipes": [
+    { "result": "workbench",     "count": 1, "ingredients": { "wood": 6 } },
+    { "result": "campfire",      "count": 1, "ingredients": { "wood": 4, "stone": 3 } },
+    { "result": "torch",         "count": 4, "ingredients": { "wood": 1, "coal": 1 } },
+    { "result": "stone_axe",     "count": 1, "ingredients": { "wood": 3, "stone": 3 }, "station": "workbench" },
+    { "result": "stone_pickaxe", "count": 1, "ingredients": { "wood": 3, "stone": 3 }, "station": "workbench" },
+    { "result": "stone_sword",   "count": 1, "ingredients": { "wood": 2, "stone": 4 }, "station": "workbench" },
+    { "result": "wooden_wall",   "count": 2, "ingredients": { "wood": 2 }, "station": "workbench" },
+    { "result": "wooden_door",   "count": 1, "ingredients": { "wood": 4 }, "station": "workbench" },
+    { "result": "wooden_floor",  "count": 4, "ingredients": { "wood": 2 }, "station": "workbench" },
+    { "result": "stone_wall",    "count": 2, "ingredients": { "stone": 3 }, "station": "workbench" },
+    { "result": "cooked_meat",   "count": 1, "ingredients": { "raw_meat": 1 }, "station": "campfire" }
+  ]
+}
