@@ -1,0 +1,27 @@
+{
+  "_comment": "Everything that can sit in your inventory. 'places' means the item becomes that block when you right-click. 'tool' items help you break blocks faster. 'food' items fill hunger.",
+
+  "wood":          { "name": "Wood",           "color": "#a8743f", "accent": "#7a5230", "icon": "log" },
+  "stone":         { "name": "Stone",          "color": "#9a9ea2", "accent": "#6f7378", "icon": "pebble" },
+  "coal":          { "name": "Coal",           "color": "#2b2b31", "accent": "#55555e", "icon": "lump" },
+  "raw_copper":    { "name": "Raw Copper",     "color": "#d9824a", "accent": "#9a5228", "icon": "lump" },
+  "raw_iron":      { "name": "Raw Iron",       "color": "#d8c2b0", "accent": "#8c7a6c", "icon": "lump" },
+  "raw_gold":      { "name": "Raw Gold",       "color": "#f2c53d", "accent": "#b08414", "icon": "lump" },
+  "skystone":      { "name": "Skystone",       "color": "#5fe3ff", "accent": "#e8fbff", "icon": "gem" },
+  "gloom_shard":   { "name": "Gloom Shard",    "color": "#5b3f9e", "accent": "#b8f0ff", "icon": "gem" },
+  "berries":       { "name": "Berries",        "color": "#d8345f", "accent": "#4f9a46", "icon": "berry", "food": 3 },
+  "raw_meat":      { "name": "Raw Meat",       "color": "#e0727a", "accent": "#f6d2d4", "icon": "meat", "food": 1 },
+  "cooked_meat":   { "name": "Cooked Meat",    "color": "#a8562f", "accent": "#f1d2a8", "icon": "meat", "food": 8 },
+
+  "stone_axe":     { "name": "Stone Axe",      "color": "#9a9ea2", "accent": "#a8743f", "icon": "axe",     "stack": 1, "tool": { "type": "axe",     "tier": 1, "power": 3.0 }, "damage": 2 },
+  "stone_pickaxe": { "name": "Stone Pickaxe",  "color": "#9a9ea2", "accent": "#a8743f", "icon": "pickaxe", "stack": 1, "tool": { "type": "pickaxe", "tier": 1, "power": 3.0 }, "damage": 2 },
+  "stone_sword":   { "name": "Stone Sword",    "color": "#b4b8bc", "accent": "#a8743f", "icon": "sword",   "stack": 1, "damage": 4 },
+
+  "workbench":     { "name": "Workbench",      "places": "workbench" },
+  "campfire":      { "name": "Campfire",       "places": "campfire" },
+  "torch":         { "name": "Torch",          "places": "torch" },
+  "wooden_wall":   { "name": "Wooden Wall",    "places": "wooden_wall" },
+  "stone_wall":    { "name": "Stone Wall",     "places": "stone_wall" },
+  "wooden_door":   { "name": "Wooden Door",    "places": "wooden_door" },
+  "wooden_floor":  { "name": "Wooden Floor",   "places": "wooden_floor" }
+}

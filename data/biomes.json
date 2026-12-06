@@ -1,0 +1,24 @@
+{
+  "_comment": "The world picks the FIRST biome whose ranges fit. elevation/temperature/moisture go from -1 to 1. 'features' are objects scattered around: chance is per tile (0.05 = 5%).",
+  "biomes": [
+    { "id": "ocean",     "name": "Endless Sea",       "ground": "water",       "elevation": [-1.0, -0.30], "features": [] },
+    { "id": "shore",     "name": "Driftwood Shore",   "ground": "sand",        "elevation": [-0.30, -0.22],
+      "features": [ { "block": "rock", "chance": 0.012 } ] },
+    { "id": "hills",     "name": "Stoneback Hills",   "ground": "stone_floor", "elevation": [0.42, 1.0],
+      "features": [ { "block": "rock", "chance": 0.22 }, { "block": "coal_ore", "chance": 0.05 }, { "block": "copper_ore", "chance": 0.035 },
+                    { "block": "iron_ore", "chance": 0.015 }, { "block": "gold_ore", "chance": 0.004 }, { "block": "skystone_ore", "chance": 0.0012 } ],
+      "creatures": [] },
+    { "id": "frostpine", "name": "Frostpine Woods",   "ground": "snow",        "temperature": [-1.0, -0.35],
+      "features": [ { "block": "pine_tree", "chance": 0.16 }, { "block": "rock", "chance": 0.02 }, { "block": "coal_ore", "chance": 0.004 } ],
+      "creatures": [ "puffhare" ] },
+    { "id": "dunes",     "name": "Amber Dunes",       "ground": "sand",        "temperature": [0.40, 1.0], "moisture": [-1.0, 0.0],
+      "features": [ { "block": "rock", "chance": 0.015 }, { "block": "copper_ore", "chance": 0.003 } ] },
+    { "id": "forest",    "name": "Whispering Forest", "ground": "grass",       "moisture": [0.10, 1.0],
+      "features": [ { "block": "oak_tree", "chance": 0.20 }, { "block": "berry_bush", "chance": 0.025 }, { "block": "rock", "chance": 0.012 } ],
+      "creatures": [ "puffhare" ] },
+    { "id": "meadow",    "name": "Sunny Meadow",      "ground": "grass",
+      "features": [ { "block": "oak_tree", "chance": 0.035 }, { "block": "rock", "chance": 0.02 }, { "block": "berry_bush", "chance": 0.015 },
+                    { "block": "coal_ore", "chance": 0.004 }, { "block": "copper_ore", "chance": 0.002 } ],
+      "creatures": [ "puffhare" ] }
+  ]
+}

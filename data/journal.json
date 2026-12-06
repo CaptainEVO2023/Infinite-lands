@@ -1,0 +1,20 @@
+{
+  "_comment": "The Wayfinder's Journal. Steps happen in order. type can be: distance, have_item, craft, place, mine_tag, shelter, light, survive_night.",
+  "chapters": [
+    {
+      "id": "first_night",
+      "title": "Chapter 1: Survive the First Night",
+      "steps": [
+        { "type": "distance",      "count": 12,                                 "title": "Look around",        "hint": "Walk away from where you woke up. Use WASD." },
+        { "type": "have_item",     "target": "wood",  "count": 10,              "title": "Gather wood",        "hint": "Hold left-click on a tree to chop it." },
+        { "type": "have_item",     "target": "stone", "count": 6,               "title": "Gather stone",       "hint": "Hold left-click on a grey rock." },
+        { "type": "place",         "targets": ["workbench"],                    "title": "Make a Workbench",   "hint": "Press E, craft a Workbench, then right-click to place it." },
+        { "type": "craft",         "targets": ["stone_axe", "stone_pickaxe"],   "title": "Craft stone tools",  "hint": "Stand near your Workbench, press E, craft an Axe and a Pickaxe." },
+        { "type": "mine_tag",      "target": "ore",                             "title": "Discover a resource","hint": "Find a rock with coloured specks and mine it with your Pickaxe." },
+        { "type": "shelter",                                                    "title": "Build a shelter",    "hint": "Surround yourself with walls and add a door. Stand inside." },
+        { "type": "light",                                                      "title": "Light the dark",     "hint": "Craft and place a Campfire or a Torch." },
+        { "type": "survive_night",                                              "title": "Survive the night",  "hint": "Stay safe in the light until the sun rises." }
+      ]
+    }
+  ]
+}
